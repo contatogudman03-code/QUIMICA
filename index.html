@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interface Química Neural | Neural Interface</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="cyber-interface">
+    <div id="canvas-container"></div>
+
+    <div id="splash-screen" class="splash-active">
+        <div class="splash-content">
+            <h1 class="splash-title glitch-text" data-text="INTERFACE QUÍMICA NEURAL">INTERFACE QUÍMICA NEURAL</h1>
+            <h2 class="splash-subtitle">SENAC LAPA SCIPIÃO // PROF. VALMIR</h2>
+            <h3 class="splash-author">DESENVOLVIDO POR: ARTHUR FERNANDES T13</h3>
+            <button id="start-btn" class="cyber-btn">
+                <span class="btn-text">ESTABELECER CONEXÃO NEURAL</span>
+                <span class="btn-glitch"></span>
+            </button>
+        </div>
+        <div class="lunar-horizon"></div>
+    </div>
+    
+    <div class="hud-overlay hud-hidden">
+        <header class="hud-header">
+            <div class="status-indicator">
+                <span class="glitch-text" data-text="NEURAL_LINK_ACTIVE">NEURAL_LINK_ACTIVE</span>
+                <div class="pulse-dot"></div>
+            </div>
+            <div class="project-title">QUÍMICA_NEURAL_V1.0 // PROF_VALMIR</div>
+        </header>
+
+        <main class="hud-main">
+            <section class="molecule-info" id="info-panel">
+                <h1 id="molecule-name" class="neon-title">HIDROCARBONETO</h1>
+                <div class="info-block">
+                    <span class="label">NOMENCLATURA:</span>
+                    <p id="nomenclature-text">O ponto de partida da química orgânica fundamenta-se nos hidrocarbonetos, moléculas compostas exclusivamente por carbono e hidrogênio, onde o metano representa a estrutura mais simples e estável, utilizando o sufixo 'o' para sua identificação técnica.</p>
+                </div>
+                <div class="info-block">
+                    <span class="label">PROPRIEDADES_FÍSICAS:</span>
+                    <p id="properties-text">Devido à sua natureza apolar, apresenta insolubilidade total em água e pontos de fusão e ebulição extremamente baixos, mantendo-se em estado gasoso sob condições normais de temperatura e pressão em virtude das fracas forças de London.</p>
+                </div>
+            </section>
+
+            <nav class="hud-nav">
+                <button id="prev-btn" class="nav-arrow">
+                    <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                </button>
+                <div class="slide-counter">
+                    <span id="current-slide">01</span> / <span id="total-slides">11</span>
+                </div>
+                <button id="next-btn" class="nav-arrow">
+                    <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                </button>
+            </nav>
+        </main>
+
+        <footer class="hud-footer">
+            <div class="sensor-data">
+                <span>ROT_X: <i id="val-rot-x">0.00</i></span>
+                <span>ROT_Y: <i id="val-rot-y">0.00</i></span>
+                <span>TEMP: 298K</span>
+            </div>
+            <div class="branding">ARTHUR FERNANDES T13 // SENAC_LAPA_SCIPIÃO // DISCIPLINA_QUÍMICA</div>
+        </footer>
+    </div>
+
+    <!-- Three.js and Post-processing dependencies -->
+    <script async src="https://unpkg.com/es-module-shims@1.8.0/dist/es-module-shims.js"></script>
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.156.1/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.156.1/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
